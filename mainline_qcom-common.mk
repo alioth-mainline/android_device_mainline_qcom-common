@@ -50,8 +50,10 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set_bool,libion,legacy_impl,$(TARGET_QCOM_SOC_FAMILY_DOWNSTREAM_IS_PRE_GKI))
 
 # Media
+ifneq ($(TARGET_MEDIA_USE_CUSTOM_PROFILES),true)
 PRODUCT_PACKAGES += \
     media_profiles.xml
+endif
 
 # Modem
 PRODUCT_PACKAGES += \
