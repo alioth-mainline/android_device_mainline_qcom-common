@@ -51,8 +51,8 @@ $(call soong_config_set_bool,libion,legacy_impl,$(TARGET_QCOM_SOC_FAMILY_DOWNSTR
 
 # Media
 ifneq ($(TARGET_MEDIA_USE_CUSTOM_PROFILES),true)
-PRODUCT_PACKAGES += \
-    media_profiles.xml
+PRODUCT_COPY_FILES += \
+    $(MAINLINE_QCOM_COMMON_PATH)/media/media_profiles.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml
 endif
 
 # Modem
