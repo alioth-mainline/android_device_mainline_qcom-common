@@ -5,12 +5,27 @@
 |-------|-----------|-------------|
 | qcom-caf-aidl | boot-hal_qcom-caf-aidl | Downstream boot control HAL from hardware/qcom-caf/bootctrl |
 
+## GNSS
+
+### TARGET_GNSS_HAL
+| Value | Directory | Description |
+|-------|-----------|-------------|
+| kona | gnss-hal_kona | A GNSS HAL that was originally made for SM8250 (`kona`) SoC. See `hardware/mainline/qcom-experimental/interfaces/gnss/kona/README.md`. |
+
 ## Power-off alarm
 
 ### TARGET_USES_POWEROFF_ALARM
 | Value | Directory | Description |
 |-------|-----------|-------------|
 | true | power-off-alarm | RTC alarm for DeskClock. See `hardware/mainline/qcom/power-off-alarm/README.md` |
+
+## Radio
+
+### TARGET_RADIO_HAL
+| Value | Directory | Description |
+|-------|-----------|-------------|
+| qmi | radio-hal_qmi | Pure-QMI AIDL v5 Radio HAL over QRTR (Rust APEX). See `hardware/mainline/qcom-experimental/radio/README.md`, was primarily tested on SM8250 SoC. |
+| qrild | radio-hal_qrild | A fork of [aospm qrild](https://github.com/aospm/qrild), located at `hardware/mainline/aospm/qrild`, was primarily tested on SDM845 and SDM429 SoC. |
 
 ## Time
 

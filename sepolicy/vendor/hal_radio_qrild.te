@@ -1,0 +1,13 @@
+type hal_radio_qrild, domain;
+hal_server_domain(hal_radio_qrild, hal_telephony)
+
+type hal_radio_qrild_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_radio_qrild)
+
+net_domain(hal_radio_qrild)
+
+allow hal_radio_qrild self:qipcrtr_socket create_socket_perms_no_ioctl;
+
+allow hal_radio_qrild self:capability net_admin;
+allow hal_radio_qrild self:udp_socket { create ioctl };
+allowxperm hal_radio_qrild self:udp_socket ioctl { SIOCGIFFLAGS SIOCSIFFLAGS };
